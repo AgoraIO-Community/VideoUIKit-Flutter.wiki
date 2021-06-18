@@ -2,7 +2,7 @@
 
 ## Adding Video Calling to your App
 
-In this module, the main class type is `AgoraClient`. To create a basic instance of this class, you only need your Agora App Id (Refer to this article to generate your App Id) and a channel name:
+In this module, the main class type is `AgoraClient`. To create a basic instance of this class, you only need your Agora App Id (Refer to [this](https://www.agora.io/en/blog/how-to-get-started-with-agora) article to generate your App Id) and a channel name:
 
 ```dart
 final AgoraClient client = AgoraClient(
