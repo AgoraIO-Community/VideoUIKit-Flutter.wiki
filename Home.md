@@ -18,3 +18,8 @@ When you're setting up your own streaming application with Agora, a few technica
   * Display number of users in the channel
   * Automatically fetch token from a given token server
   * Subscribing to high or low-quality video streams
+
+## See more:
+  * [Installation](https://github.com/AgoraIO-Community/Flutter-UIKit/wiki/Installation)
+  * [Examples](https://github.com/AgoraIO-Community/Flutter-UIKit/wiki/Examples)
+  * [Documentation](https://pub.dev/documentation/agora_uikit/)
