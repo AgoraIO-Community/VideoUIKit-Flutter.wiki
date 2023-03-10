@@ -183,3 +183,28 @@ AgoraVideoButtons(
 
 To know about more customizations present in the `AgoraVideoButtons` class please refer to the [documentation](https://pub.dev/documentation/agora_uikit/latest/agora_uikit/AgoraVideoButtons-class.html).
 
+## Cloud Recording
+
+You can add cloud recording to your Agora UIKit by enabling the `cloudRecordingEnabled: true` parameter in the `AgoraVideoButtons` class. This will only work if you client is configured to include the `cloudStorageData`. You will need to create a customer ID and secret which you can [learn about here](https://docs.agora.io/en/video-calling/reference/manage-agora-account?platform=flutter#generate-a-customer-id-and-customer-secret). 
+
+Currently only Google Cloud is supported, and you will need to have created a storage bucket in Google Cloud.
+
+> Note: Cloud Recording uses UID 101, so if you are trying to record a call with a user with UID 101, they will be excluded from the recording. 
+
+```dart
+final AgoraClient client = AgoraClient(
+  agoraConnectionData: AgoraConnectionData(
+    appId: '<--App Id-->',
+    channelName: 'test',
+  ),
+  cloudStorageData: CloudStorageData(
+    customerKey: '<--RESTful Customer Key-->',
+    customerSecret: '<--RESTful Customer Secret-->',
+    cloudStorageProvider: CloudStorageProvider.googleCloud,
+    bucketName: '<--Bucket Name-->',
+    accessKey: '<--Access Key-->',
+    secretKey: ''<--Secret Key-->'',
+  ),
+);
+```
+
