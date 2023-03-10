@@ -203,7 +203,7 @@ final AgoraClient client = AgoraClient(
     cloudStorageProvider: CloudStorageProvider.googleCloud,
     bucketName: '<--Bucket Name-->',
     accessKey: '<--Access Key-->',
-    secretKey: ''<--Secret Key-->'',
+    secretKey: '<--Secret Key-->',
   ),
 );
 ```
