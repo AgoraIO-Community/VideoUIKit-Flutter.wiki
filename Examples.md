@@ -185,7 +185,7 @@ To know about more customizations present in the `AgoraVideoButtons` class pleas
 
 ## Cloud Recording
 
-You can add cloud recording to your Agora UIKit by enabling the `cloudRecordingEnabled: true` parameter in the `AgoraVideoButtons` class. You will need to create a customer ID and secret which you can [learn about here](https://docs.agora.io/en/video-calling/reference/manage-agora-account?platform=flutter#generate-a-customer-id-and-customer-secret). And lastly you will need to create a cloud recording server which you can do [here](https://github.com/AgoraIO-Community/Cloud-Recording-Golang)
+You can add cloud recording to your Agora UIKit by enabling the `cloudRecordingEnabled: true` parameter in the `AgoraVideoButtons` class. You will need to create a customer ID and secret which you can [learn about here](https://docs.agora.io/en/video-calling/reference/manage-agora-account?platform=flutter#generate-a-customer-id-and-customer-secret). And lastly you will need to create a cloud recording server which you can do [here](https://github.com/AgoraIO-Community/agora-server)
 
 
 ```dart
